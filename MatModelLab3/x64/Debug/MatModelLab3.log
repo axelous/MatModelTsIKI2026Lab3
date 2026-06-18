@@ -1,0 +1,32 @@
+﻿  main.cpp
+C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\NvCloth\ps\PsAllocator.h(49,9): warning C4005: PX_ALLOC: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\foundation\PxAllocator.h(68,9):
+      см. предыдущее определение "PX_ALLOC"
+  
+C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\NvCloth\ps\PsAllocator.h(51,9): warning C4005: PX_FREE: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\foundation\PxAllocator.h(73,9):
+      см. предыдущее определение "PX_FREE"
+  
+C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\NvCloth\ps\PsAllocator.h(59,9): warning C4005: PX_NEW: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\foundation\PxAllocator.h(88,9):
+      см. предыдущее определение "PX_NEW"
+  
+C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\NvCloth\ps\PsAllocator.h(61,9): warning C4005: PX_DELETE: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\foundation\PxAllocator.h(90,9):
+      см. предыдущее определение "PX_DELETE"
+  
+C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\NvCloth\ps\PsAllocator.h(72,9): warning C4005: PX_DELETE_ARRAY: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Users\Axelous\source\repos\MatModelLab3\MatModelLab3\lib\include\foundation\PxAllocator.h(91,9):
+      см. предыдущее определение "PX_DELETE_ARRAY"
+  
+PhysXExtensions_static_64.lib(ExtRigidBodyExt.obj) : warning LNK4099: "PhysXExtensions_static_64.pdb" PDB не найден с "PhysXExtensions_static_64.lib(ExtRigidBodyExt.obj)" или на "C:\Users\Axelous\source\repos\MatModelLab3\x64\Debug\PhysXExtensions_static_64.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+PhysXExtensions_static_64.lib(ExtSimpleFactory.obj) : warning LNK4099: "PhysXExtensions_static_64.pdb" PDB не найден с "PhysXExtensions_static_64.lib(ExtSimpleFactory.obj)" или на "C:\Users\Axelous\source\repos\MatModelLab3\x64\Debug\PhysXExtensions_static_64.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+SnippetRender_static_64.lib(SnippetCamera.obj) : warning LNK4099: "SnippetRender_static__64.pdb" PDB не найден с "SnippetRender_static_64.lib(SnippetCamera.obj)" или на "C:\Users\Axelous\source\repos\MatModelLab3\x64\Debug\SnippetRender_static__64.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+SnippetRender_static_64.lib(SnippetFontRenderer.obj) : warning LNK4099: "SnippetRender_static__64.pdb" PDB не найден с "SnippetRender_static_64.lib(SnippetFontRenderer.obj)" или на "C:\Users\Axelous\source\repos\MatModelLab3\x64\Debug\SnippetRender_static__64.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+SnippetRender_static_64.lib(SnippetRender.obj) : warning LNK4099: "SnippetRender_static__64.pdb" PDB не найден с "SnippetRender_static_64.lib(SnippetRender.obj)" или на "C:\Users\Axelous\source\repos\MatModelLab3\x64\Debug\SnippetRender_static__64.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+  MatModelLab3.vcxproj -> C:\Users\Axelous\source\repos\MatModelLab3\x64\Debug\MatModelLab3.exe
